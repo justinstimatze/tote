@@ -35,7 +35,7 @@ type Config struct {
 func LoadConfig() (*Config, error) {
 	home, _ := os.UserHomeDir()
 	c := &Config{
-		Model:   envOr("TOTE_ASK_MODEL", "claude-sonnet-5-5"),
+		Model:   envOr("TOTE_ASK_MODEL", "claude-haiku-5-5"),
 		Effort:  envOr("TOTE_ASK_EFFORT", "medium"),
 		Sample:  1,
 		Redact:  os.Getenv("TOTE_REDACT") == "1",
