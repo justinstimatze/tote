@@ -93,7 +93,7 @@ changing them later in the environment does nothing; run `tote install` again in
 | `TOTE_REDACT=1` | Keeps transcript text out of tote's log and turns off the response cache. It does not change what goes to the API. |
 | `TOTE_DAILY_USD=5` | Caps spend per day across all projects, summed from the log. It counts only checks that returned, so it is approximate. With a cap set, tote refuses to run on a model it has no price for. |
 | `TOTE_SAMPLE=0.5` | Checks that fraction of turns, from 0 to 1. |
-| `TOTE_ASK_MODEL`, `TOTE_ASK_EFFORT` | The checker model and effort. The defaults are `claude-sonnet-5-5` at `medium`. |
+| `TOTE_ASK_MODEL`, `TOTE_ASK_EFFORT` | The checker model and effort. The defaults are `claude-haiku-5-5` at `medium`. On 12 replayed checks from 2026-11-29..30, Haiku 5.5 flagged 35 of Sonnet 5.5's 43 rows plus 19 more, at $0.21 against $3.76. |
 | `TOTE_BASE_URL` | Sends checks to a different API host. Use only for a proxy you run. |
 | `TOTE_CHECK=0` | Turns the hook off. |
 

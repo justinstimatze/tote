@@ -390,7 +390,7 @@ func TestRequestBody(t *testing.T) {
 	}
 	cc1h := m{"type": "ephemeral", "ttl": "1h"}
 	eq := func(a, b any) bool { x, _ := json.Marshal(a); y, _ := json.Marshal(b); return string(x) == string(y) }
-	if req.Model != "claude-sonnet-5-5" || !eq(req.System[0]["cache_control"], cc1h) || req.System[0]["text"] != System {
+	if req.Model != "claude-haiku-5-5" || !eq(req.System[0]["cache_control"], cc1h) || req.System[0]["text"] != System {
 		t.Fatalf("model/system: %v", req)
 	}
 	blocks := req.Messages[0].Content
